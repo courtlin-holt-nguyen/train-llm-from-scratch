@@ -1,0 +1,6 @@
+.env
+.env.*
+.claude/settings.local.json
+.playwright-mcp/
+__pycache__/
+.pytest_cache/
